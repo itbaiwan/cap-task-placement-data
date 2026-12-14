@@ -1,0 +1,17 @@
+{
+  "experiment": "A",
+  "arm": "sp",
+  "seed": 3111,
+  "online_unique": 1700,
+  "online_raw_calls": 1774,
+  "canonical_hv": 0.9191204155442327,
+  "feasible_nd_count": 2,
+  "first_feasible_count": 1196,
+  "feasible_discovered": true,
+  "repair_exact_evaluations": 92,
+  "repair_attempts": 31,
+  "new_feasible_from_repair": 2,
+  "online_search_seconds": 237.99,
+  "initial_population_hash": "2152a136982f2fc11ef89b674b7fdd08d08a9f5e943807f9337acb81c69a3053",
+  "status": "completed"
+}

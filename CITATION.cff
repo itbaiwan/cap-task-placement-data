@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite this dataset and identify the version or commit used for the analysis."
+type: dataset
+title: "CAP: Experimental data and analysis scripts for cloud–edge task placement under limited evaluations"
+authors:
+  - family-names: Lin
+    given-names: Jialiang
+    affiliation: Capital Normal University
+  - family-names: Zhong
+    given-names: Lujie
+    affiliation: Capital Normal University
+abstract: >-
+  Synthetic cloud–edge snapshots, run-level observations, statistical analyses
+  and scripts for reconstructing the tables and figures of the CAP study.
+  The original search engine and baseline implementations are excluded.
+keywords:
+  - edge computing
+  - cloud computing
+  - task placement
+  - constrained optimization
+  - evolutionary computation
+  - reproducibility

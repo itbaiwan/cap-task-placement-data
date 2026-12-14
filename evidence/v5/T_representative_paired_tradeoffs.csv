@@ -1,0 +1,4 @@
+metric,unit,n,delta_FULL_minus_CCMO,ci_low,ci_high
+raw_latency_mean_ms,ms,10,7.11876,5.36994975,8.742088499999996
+f2_compute_J,MJ,10,-0.9630636555499998,-1.1544925090600002,-0.7694675534742498
+cloud_input_data_MB,decimal MB,10,-3.91646,-4.888110500000001,-2.90366

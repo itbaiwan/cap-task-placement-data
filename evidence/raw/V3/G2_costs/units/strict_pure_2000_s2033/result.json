@@ -1,0 +1,11 @@
+{
+  "arm": "strict_pure_2000",
+  "seed": 2033,
+  "protocol": "B_equal_total_distinct",
+  "online_unique": 2000,
+  "online_raw_calls": 2052,
+  "canonical_hv": 0.9632616399033795,
+  "feasible_nd_count": 80,
+  "online_search_seconds": 693.0,
+  "status": "completed"
+}

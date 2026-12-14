@@ -1,0 +1,18 @@
+{
+  "arm": "rand_adm",
+  "seed": 2039,
+  "protocol": "unified_1700_total",
+  "seed_records": 50,
+  "search_budget": 1650,
+  "total_records": 1700,
+  "endpoint_hv": 1.11020690564099,
+  "feasible_nd_count": 18,
+  "wsr_hv": 1.0582778788957696,
+  "sanity_wsr_in_init": true,
+  "sanity_hv_geq_wsr": true,
+  "repair_exact_evaluations": 27,
+  "environment_hash": "b7d81beb69567fc8f433690ba79fe875418b8a93190beb9c441039dc6a5e019b",
+  "initial_population_hash": "7930dc988e20523d2d6354396f798f438c79600af788d7bfe1042c1d47a6767c",
+  "online_search_seconds": 163.85,
+  "status": "completed"
+}

@@ -1,0 +1,20 @@
+{
+  "arm": "objective_only",
+  "seed": 2040,
+  "protocol": "A_equal_online_distinct",
+  "offline_full_calls": 300,
+  "offline_unique": 300,
+  "online_unique": 1700,
+  "online_raw_calls": 1776,
+  "cache_hits": 76,
+  "canonical_hv": 0.7608823531267357,
+  "feasible_nd_count": 8,
+  "repair_exact_evaluations": 49,
+  "online_search_seconds": 318.18,
+  "initial_population_hash": "fc911f0016e9a5b0a6144da52693aeaad6ff27c37757d7b8f0cec88702ade022",
+  "source_note": {
+    "arm": "objective_only",
+    "e01_checkpoint_sha256": "59925e726192c9c1517a3721d69b2c22b431a214788f1f51d63a101294c8c67f"
+  },
+  "status": "completed"
+}

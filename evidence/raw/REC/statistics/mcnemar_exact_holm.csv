@@ -1,0 +1,4 @@
+﻿comparison,FULL_success_comparator_failure,FULL_failure_comparator_success,discordant_pairs,raw_p,holm_adjusted_p
+FULL vs OBJECTIVE-ONLY,1,0,1,1.0,1.0
+FULL vs RISK-ONLY,0,0,0,1.0,1.0
+FULL vs NO-REPAIR,14,0,14,0.0001220703125,0.0003662109375

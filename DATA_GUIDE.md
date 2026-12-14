@@ -1,0 +1,44 @@
+# Reading the data
+
+All inputs represent synthetic tasks and infrastructure. The historical scenario identifier `trace_stress` denotes the seeded generator in this study. Seed numbers identify matched snapshots. Use the scenario, method and protocol together with the seed when joining results.
+
+## Snapshot arrays
+
+The [index](evidence/snapshots/index.csv) covers 20 standard-start snapshots, 20 infeasible starts and 10 scale checks. Snapshot files were exported from the original generator. The 40 main-size scenario and initial-population hashes were checked against the archived metadata when the arrays were exported. The 100- and 500-task runs did not store comparable hashes, so their index marks them as regenerated only. A scenario hash covers the fields serialized by the original generator. The generator is outside this archive. The file checksums cover the actual NPZ bytes.
+
+```python
+import numpy as np
+with np.load("evidence/snapshots/n300_s2031.npz", allow_pickle=False) as a:
+    print(a["task_bits"].shape, a["initial_population"].shape)
+    print(a["node_type"], a["deadline_s"][:5])
+```
+
+| Array | Meaning |
+| --- | --- |
+| task_bits, task_cycles, deadline_s | Input bits, required CPU cycles and deadline in seconds, one row per task |
+| user_xy, node_xy, node_type, cpu_hz | Synthetic coordinates, node class and processing frequency in cycles/s |
+| channel_gains, link_rate_factors | Task × node matrices used by the uplink model |
+| background_arrivals, cpu_contention_factors | Per-node background load and CPU contention parameters |
+| max_capacity, queue_base_delay, backhaul_bw_scale, cloud_extra_delay | Capacity and model parameters from the seeded environment |
+| initial_population | 80 × task count, zero-based integer node labels. Standard initialization for ordinary runs. The +H transformation is applied by the original implementation. The exported ordinary population precedes enrichment. Recovery seeds use the archived infeasible population. |
+| unique300_placements | 300 × 300 training, validation and test assignment vectors combined, in original row order. Included only for the 20 ordinary main seeds. All 6,000 per-row identity keys were cross-checked. |
+
+Each `evidence/raw/V2/runs/E01/units/seed_*/dataset_UNIQUE300.npz` contains X (300 × 30 features), Y (two normalized prediction targets), F_phys (physical targets) and disjoint train_idx, val_idx, test_idx arrays. The CSV alongside it lists row, split and placement identity. The training set has 210 rows, validation 45, test 45. The earlier learned recovery study used a separate historical row split with overlapping identities.
+
+## Interpreting outcomes
+
+- **HV** is feasible hypervolume at the retained endpoint. Higher is better. For 300 tasks the normalization bounds run from zero to (200 ms, 6,000,000 J, 1), with reference (1.1, 1.1, 1.1). HV can exceed one. ND is the count of feasible nondominated solutions. The third objective is a cloud-path proxy. It differs from the separate cloud input metric in decimal MB.
+- **Records** count distinct complete evaluations per run, including initialization and repair. Raw calls can exceed the record budget through repeated identities. Analytical screening is separate. Protocol A allows 1,700 online records. Learned FULL and MLP also use 300 offline records. Protocol B gives nonlearned methods 2,000 online records. Runtime is measured in seconds.
+- **SP** is STRICT-PURE. FULL is the optional learned two-stream setting. RANDOM and OBJECTIVE-ONLY in the admission study have their own learned execution paths. RND+H is a separate paired comparison with SP+H. For +H runs, the seed construction is counted within the cap. Standalone WSR evaluates a set, whereas +H inserts its first feasible solution along with three other constructions. WS+ uses the capped implementation and an endpoint of at most 80 solutions. The [WS+ records](evidence/v37/ws_plus_capped/) contain endpoint objective vectors, archive metrics and distinct record counts.
+- **Recovery** uses `evidence/v36/recovery_runs.csv`. A is the infeasible-start experiment, B the ordinary-start endpoint ablation. These letters are independent of the matched-budget labels above. Empty first-feasible fields for B are by design. Use the discovered flag for A and assign 1,700 to nondiscoveries for restricted means.
+- **Representative metrics** are single selected placements. Compute and upload energy in the underlying files use joules. Reported compute energy uses MJ. Per-seed values in the representative CSVs are retained at archived precision.
+
+## Exclusions and provenance
+
+`evidence/raw/` contains selected archived CSV, JSON and numeric NPZ inputs, including historical aggregate files and run diagnostics. It does not contain every candidate record or the entire original experiment tree. `evidence/snapshots/` contains the seeded snapshot exports. Result CSVs, statistics and table fragments are derived. The separate input hash list generated by the historical analysis covers its own inputs. Use the top-level SHA256SUMS for the whole distribution.
+
+* S2 background-load rows are retained for audit only and marked excluded_S2 in the run manifest. Environment rebuilding did not preserve the transformation consistently. The reported scale table includes S1 and S3 only.
+* The G2-A additive timing decomposition is excluded due to nested instrumentation. The original instrumentation code is excluded.
+* The legacy pure_constraint arm is distinct from strict_pure. Reused and repeated records in the V2 and G1 files must not be counted as independent replications.
+* The zero MOPSO call counters and preliminary classification in the G0 diagnostic came from an observer attached to the outer environment. The search rebuilt that environment. Interpret personal-best updates and archive state as in Supplement S2.
+* The driver uses relative paths, isolated output directories and fallback fonts. Original numerical observations and budgets are preserved. The plotting and statistics scripts were prepared with GitHub Copilot assistance. OpenAI Codex assisted with release preparation, portability edits and verification scripts.

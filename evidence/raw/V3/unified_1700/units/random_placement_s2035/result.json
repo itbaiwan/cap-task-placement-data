@@ -1,0 +1,14 @@
+{
+  "arm": "random_placement",
+  "seed": 2035,
+  "protocol": "construct_only",
+  "endpoint_hv": 0.0,
+  "feasible_nd_count": 0,
+  "feasible": false,
+  "raw_f1_ms": 74.9550032724766,
+  "raw_f2_J": 338104.28227192396,
+  "raw_f3": 0.009934727452982843,
+  "environment_hash": "dc5bbfd50f99c6cd845daf7ac3e1e6d609a279629ba7b2e3d10aea8784967c46",
+  "online_search_seconds": 0.01,
+  "status": "completed"
+}

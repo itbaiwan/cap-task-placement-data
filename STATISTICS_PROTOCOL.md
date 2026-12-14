@@ -1,0 +1,10 @@
+# Statistical protocol
+
+The unit is a paired synthetic snapshot. The two groups (2031–2040 and 2051–2060) use the same generator. No cross-distribution test is implied. Use unrounded per-seed values throughout.
+
+* **Standard quality.** Exact two-sided sign flips use all 1,024 assignments per group, absolute summed difference and a 1e-12 comparison tolerance. The original FULL versus five baselines families remain separate. Admission, FULL versus SP, matched total budget, and original model contrasts have 3, 2, 5, and 2 tests, respectively. See `evidence/paired_statistics.csv`.
+* **SP versus external methods.** The post-hoc ten-test Holm family includes five comparisons in each of two groups. This rule was chosen before computing these contrasts, after seeing the earlier results. It is not a pre-registration. Positive values favor SP. See `evidence/v5/`.
+* **Heuristic enrichment.** A separate post-hoc family contains six contrasts per group. Positive differences favor SP+H. The WS+ comparator uses the capped, pruned endpoint. Preserve negative as well as positive contrasts.
+* **Uncertainty.** Holm uses cumulative maxima of ordered step-down products. Paired percentile intervals are pointwise 95% intervals, not simultaneous intervals. The quality and representative comparisons use NumPy RandomState(91723) and 20,000 resamples. The seeded and SP recovery analyses use Python random.Random(91723) and 20,000 resamples. Selected-solution differences are descriptive.
+* **Discovery.** The older learned experiment uses first feasible acquisitions, with 10,000 paired resamples and seeds 20260906–20260908, and Holm correction across three exact McNemar comparisons. The SP experiment measures the generation-end count at first retention, using one two-sided exact McNemar test. Both cap nondiscoveries at 1,700 records for restricted means. Do not pool the protocols. The SP standard-start endpoint comparison enumerates all 2^20 sign assignments.
+* **Scale and timing.** Five pairs per task count are descriptive. Concurrent wall times are observations only. Matched record counts do not imply matched computational work.

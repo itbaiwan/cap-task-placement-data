@@ -1,0 +1,17 @@
+{
+  "arm": "nsga2",
+  "seed": 2038,
+  "protocol": "unified_1700_total",
+  "seed_records": 50,
+  "search_budget": 1650,
+  "total_records": 1700,
+  "endpoint_hv": 1.111405119760961,
+  "feasible_nd_count": 6,
+  "wsr_hv": 1.0688915474930425,
+  "sanity_wsr_in_init": true,
+  "sanity_hv_geq_wsr": true,
+  "environment_hash": "38ab2d1a246e0f3ef2edca1bf540cb5b6bfa3425dc6bcfac82cc6ed9622cd40d",
+  "initial_population_hash": "8202190a11c51536f8fa2b2c41f0a5567b610bb55b6b26238ab19c59f1c7af83",
+  "online_search_seconds": 20.92,
+  "status": "completed"
+}

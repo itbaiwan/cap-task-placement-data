@@ -1,0 +1,21 @@
+{
+  "arm": "nsga2_fresh",
+  "algorithm": "NSGA-II",
+  "seed": 2053,
+  "protocol": "A_equal_online_distinct",
+  "offline_full_calls": 0,
+  "offline_unique": 0,
+  "offline_fit_unique": 0,
+  "offline_test_unique": 0,
+  "online_raw_calls": "",
+  "online_unique": 1700,
+  "cache_hits": "",
+  "cache_misses": "",
+  "online_search_seconds": 21.79,
+  "cold_start_seconds": 21.79,
+  "canonical_hv": 0.5900591987825882,
+  "feasible_nd_count": 1,
+  "scenario_hash": "5f912eadfff4da4375fd8845504aa3bcf90a069bc26b99c6d1096ed28e12778d",
+  "initial_population_hash": "25b1de68f3d27c980610c76faa1cfe96cfc0ca098fb59141ad208af695fa7f96",
+  "status": "completed"
+}

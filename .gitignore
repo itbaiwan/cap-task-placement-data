@@ -1,0 +1,14 @@
+/build/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pkl
+*.log
+*.zip
+.env*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.ipynb_checkpoints/

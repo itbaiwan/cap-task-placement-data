@@ -1,0 +1,45 @@
+{
+  "mopso_2031": {
+    "calls": 0,
+    "unique": 0,
+    "feasible_evals": 0,
+    "new_feasible_beyond_init": 0,
+    "pbest_accept": 267,
+    "pbest_reject": 1353,
+    "pbest_reject_feas_rule": 21,
+    "pbest_reject_cv_rule": 1332,
+    "pbest_reject_nondominated": 0,
+    "archive_size_final": 1,
+    "archive_size_max": 1,
+    "archive_size_distinct": 1,
+    "endpoint_hv": 0.6761221748882186,
+    "online_unique_budget": 1700,
+    "classification": "CASE_3_SUSPECT_NOT_RUNNING"
+  },
+  "mopso_2055": {
+    "calls": 0,
+    "unique": 0,
+    "feasible_evals": 0,
+    "new_feasible_beyond_init": 0,
+    "pbest_accept": 357,
+    "pbest_reject": 1263,
+    "pbest_reject_feas_rule": 21,
+    "pbest_reject_cv_rule": 1242,
+    "pbest_reject_nondominated": 0,
+    "archive_size_final": 1,
+    "archive_size_max": 1,
+    "archive_size_distinct": 1,
+    "endpoint_hv": 0.6030035846125068,
+    "online_unique_budget": 1700,
+    "classification": "CASE_3_SUSPECT_NOT_RUNNING"
+  },
+  "moead3_2031": {
+    "decisions": 3240,
+    "decided_feasibility": 23,
+    "decided_cv": 3217,
+    "reached_chebyshev": 0,
+    "chebyshev_flips": 0,
+    "wall_seconds": 10.6,
+    "interpretation": "replacement decisions overwhelmingly decided by feasibility/CV; the Chebyshev branch (only place 2-obj vs 3-obj differ) is rarely reached, explaining bitwise-identical 2obj/3obj outcomes"
+  }
+}

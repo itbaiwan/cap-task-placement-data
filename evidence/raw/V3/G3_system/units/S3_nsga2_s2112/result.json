@@ -1,0 +1,13 @@
+{
+  "scenario": "S3",
+  "arm": "nsga2",
+  "seed": 2112,
+  "users": 500,
+  "feasibility_witness_in_init": 1,
+  "offline_full_calls": 0,
+  "online_unique": 1700,
+  "canonical_hv": 0.668260346307984,
+  "feasible_nd_count": 1,
+  "online_search_seconds": 30.2,
+  "status": "completed"
+}

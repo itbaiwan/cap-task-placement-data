@@ -1,0 +1,17 @@
+{
+  "experiment": "A",
+  "arm": "sp_norec",
+  "seed": 3105,
+  "online_unique": 1700,
+  "online_raw_calls": 1700,
+  "canonical_hv": 0.0,
+  "feasible_nd_count": 0,
+  "first_feasible_count": null,
+  "feasible_discovered": false,
+  "repair_exact_evaluations": 0,
+  "repair_attempts": 0,
+  "new_feasible_from_repair": 0,
+  "online_search_seconds": 223.48,
+  "initial_population_hash": "9d0a0259a4ce30bbc49c9b88c1976ad0f091fc5dfe7c244abdc640e4d7b26eed",
+  "status": "completed"
+}

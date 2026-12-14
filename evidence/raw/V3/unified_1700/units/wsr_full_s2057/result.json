@@ -1,0 +1,12 @@
+{
+  "arm": "wsr_full",
+  "seed": 2057,
+  "protocol": "wsr_55",
+  "total_records": 50,
+  "endpoint_hv": 1.1050739956101452,
+  "feasible_nd_count": 19,
+  "feasible": true,
+  "environment_hash": "fb48188a27fcfeef85864e865ed7c1897f2e389aa522849f92fe3b6138c81e26",
+  "online_search_seconds": 1.37,
+  "status": "completed"
+}

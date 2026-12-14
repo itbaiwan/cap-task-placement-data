@@ -1,0 +1,17 @@
+{
+  "arm": "ccmo",
+  "seed": 2054,
+  "protocol": "unified_1700_total",
+  "seed_records": 50,
+  "search_budget": 1650,
+  "total_records": 1700,
+  "endpoint_hv": 1.127356845921288,
+  "feasible_nd_count": 80,
+  "wsr_hv": 1.0730512021737832,
+  "sanity_wsr_in_init": true,
+  "sanity_hv_geq_wsr": true,
+  "environment_hash": "ea0edf3316bf151593c31018dd3e0621168e07064353b3656bee0b48c9bcb1d7",
+  "initial_population_hash": "7ee3832e9894dc5e0cf748f7539b4c2a1ad24f7ee0e95389f5fa2a7f8908eb56",
+  "online_search_seconds": 15.1,
+  "status": "completed"
+}

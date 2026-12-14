@@ -1,0 +1,7 @@
+﻿protocol,model,n_seeds,spearman_f1_mean,spearman_f1_sd,spearman_f2_mean,spearman_f2_sd,kendall_f1_mean,kendall_f2_mean
+UNIQUE300,moe,10,0.5148,0.4908,0.5963,0.3065,0.3778,0.4372
+UNIQUE300,mlp,10,-0.0035,0.6686,0.2789,0.5206,0.0048,0.2024
+HIST_GROUP,moe,10,0.2654,0.6164,0.666,0.2757,0.1867,0.5041
+HIST_GROUP,mlp,10,-0.004,0.6667,0.1104,0.6394,-0.0039,0.0899
+HIST_ROW,moe,10,0.502,0.495,0.5118,0.4196,0.3892,0.4052
+HIST_ROW,mlp,10,0.0012,0.6769,0.3051,0.5355,0.0064,0.2241

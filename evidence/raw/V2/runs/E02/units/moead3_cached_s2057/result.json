@@ -1,0 +1,23 @@
+{
+  "arm": "moead3_cached",
+  "algorithm": "MOEA/D-3obj",
+  "seed": 2057,
+  "protocol": "A_equal_online_distinct",
+  "offline_full_calls": 0,
+  "offline_unique": 0,
+  "offline_fit_unique": 0,
+  "offline_test_unique": 0,
+  "online_raw_calls": 1700,
+  "online_unique": 1700,
+  "cache_hits": 0,
+  "cache_misses": 1700,
+  "first_feasible_call_index": 1,
+  "online_search_seconds": 10.89,
+  "cold_start_seconds": 10.89,
+  "canonical_hv": 0.6749303474110335,
+  "feasible_nd_count": 1,
+  "num_strict_feasible": 2,
+  "scenario_hash": "fb48188a27fcfeef85864e865ed7c1897f2e389aa522849f92fe3b6138c81e26",
+  "initial_population_hash": "54578ed4bd15db65f39b3b966bcef1b945b3a498bde5ce4c9438fff38ddf6503",
+  "status": "completed"
+}

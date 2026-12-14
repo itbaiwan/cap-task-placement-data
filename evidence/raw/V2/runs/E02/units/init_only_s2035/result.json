@@ -1,0 +1,22 @@
+{
+  "arm": "init_only",
+  "algorithm": "SharedInitialPopulation",
+  "seed": 2035,
+  "protocol": "A_equal_online_distinct",
+  "offline_full_calls": 0,
+  "offline_unique": 0,
+  "offline_fit_unique": 0,
+  "offline_test_unique": 0,
+  "online_raw_calls": 80,
+  "online_unique": 80,
+  "cache_hits": 0,
+  "cache_misses": 80,
+  "online_search_seconds": 0.0,
+  "cold_start_seconds": 0.0,
+  "canonical_hv": 0.7081166670116189,
+  "feasible_nd_count": 1,
+  "num_strict_feasible": 1,
+  "scenario_hash": "dc5bbfd50f99c6cd845daf7ac3e1e6d609a279629ba7b2e3d10aea8784967c46",
+  "initial_population_hash": "15af5357a64a5d7aa3ec9a017a570b63d1e3e09b0b83a429a0c49597f7e6f61a",
+  "status": "completed"
+}

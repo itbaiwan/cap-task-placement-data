@@ -1,0 +1,3 @@
+﻿protocol,model,seed,n_rows,n_train,n_val,n_test,identity_disjoint,normalized_target_clip_fraction,training_seconds,best_epoch,epochs_ran,val_loss_norm_final,test_loss_norm,f1_latency_ms_MAE,f1_latency_ms_RMSE,f1_latency_ms_R2,f1_latency_ms_P90_abs_err,f2_energy_J_MAE,f2_energy_J_RMSE,f2_energy_J_R2,f2_energy_J_P90_abs_err
+UNIQUE300,moe,2033,300,210,45,45,True,0.0,21.696,39,40,0.09832347358233527,0.09800711404016856,4.148653,5.195929,0.187702,8.180083,155006.360331,164878.27624,0.068954,213731.780637
+UNIQUE300,mlp,2033,300,210,45,45,True,0.0,3.047,26,36,0.11144494647980707,0.10803027483304398,3.580525,4.584059,0.367749,7.464972,156266.244271,173458.960693,-0.030476,245158.797418

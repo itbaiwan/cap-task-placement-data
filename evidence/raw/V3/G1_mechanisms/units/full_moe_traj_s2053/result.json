@@ -1,0 +1,20 @@
+{
+  "arm": "full_moe_traj",
+  "seed": 2053,
+  "protocol": "A_equal_online_distinct",
+  "offline_full_calls": 300,
+  "offline_unique": 300,
+  "online_unique": 1700,
+  "online_raw_calls": 1752,
+  "cache_hits": 52,
+  "canonical_hv": 0.8737671564675499,
+  "feasible_nd_count": 80,
+  "repair_exact_evaluations": 12,
+  "online_search_seconds": 300.09,
+  "initial_population_hash": "25b1de68f3d27c980610c76faa1cfe96cfc0ca098fb59141ad208af695fa7f96",
+  "source_note": {
+    "arm": "full_moe_traj",
+    "e01_checkpoint_sha256": "2eb3da8d32e66d2cd998db890bc493ebeb18af773e62d9f4393c5e9e64bcd627"
+  },
+  "status": "completed"
+}

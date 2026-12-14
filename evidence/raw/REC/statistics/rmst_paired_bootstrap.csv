@@ -1,0 +1,4 @@
+﻿comparison,RMST_difference_FULL_minus_comparator,paired_bootstrap_ci95_low,paired_bootstrap_ci95_high,bootstrap_resamples,bootstrap_seed,interpretation
+FULL vs OBJECTIVE-ONLY,-101.65000000000032,-174.3512499999999,-19.999999999999993,10000,20260906,Negative values indicate faster feasibility discovery by FULL.
+FULL vs RISK-ONLY,17.649999999999636,-29.300000000000182,60.5012500000002,10000,20260907,Negative values indicate faster feasibility discovery by FULL.
+FULL vs NO-REPAIR,-513.95,-635.7512499999999,-394.1487500000001,10000,20260908,Negative values indicate faster feasibility discovery by FULL.

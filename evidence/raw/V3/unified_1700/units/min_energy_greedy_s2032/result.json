@@ -1,0 +1,14 @@
+{
+  "arm": "min_energy_greedy",
+  "seed": 2032,
+  "protocol": "construct_only",
+  "endpoint_hv": 0.0,
+  "feasible_nd_count": 0,
+  "feasible": false,
+  "raw_f1_ms": 113.74382198757847,
+  "raw_f2_J": 27337.36064089633,
+  "raw_f3": 0.0,
+  "environment_hash": "0aa43571fe442ead384d3bfc2576384a0f5a28dbbb6552e08f9c2ffd8e62b787",
+  "online_search_seconds": 0.02,
+  "status": "completed"
+}

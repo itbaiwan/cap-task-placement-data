@@ -1,0 +1,14 @@
+{
+  "arm": "edf_greedy",
+  "seed": 2059,
+  "protocol": "construct_only",
+  "endpoint_hv": 0.7182394881900347,
+  "feasible_nd_count": 1,
+  "feasible": true,
+  "raw_f1_ms": 28.00481149522047,
+  "raw_f2_J": 2213066.011760129,
+  "raw_f3": 0.07670917553784888,
+  "environment_hash": "1a28efa2356bb14bcda7dd8b1b408b175f45eaf708f60096adf2ff5b2bb03a4e",
+  "online_search_seconds": 0.04,
+  "status": "completed"
+}

@@ -1,0 +1,5 @@
+# All tables and six figures, CPython 3.12
+-r requirements-tables.txt
+Pillow==13.0.0
+reportlab==5.0.1
+PyMuPDF==1.28.2

@@ -1,0 +1,13 @@
+{
+  "scenario": "S3",
+  "arm": "strict_pure",
+  "seed": 2115,
+  "users": 500,
+  "feasibility_witness_in_init": 1,
+  "offline_full_calls": 0,
+  "online_unique": 1700,
+  "canonical_hv": 0.7875345237454361,
+  "feasible_nd_count": 14,
+  "online_search_seconds": 241.32,
+  "status": "completed"
+}

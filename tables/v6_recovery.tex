@@ -1,0 +1,21 @@
+\begin{table}[!b]
+\centering
+\caption{Discovery and record requirements. SP discovery is recorded at generation end.}
+\label{tab:recovery}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.05}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Comparator & Successes & $\Delta$RMST & 95\% CI \\
+\midrule
+\multicolumn{4}{@{}l}{Learned configuration: complete versus} \\
+Objective-only & 18/17 & -101.7 & [-174.4, -20.0] \\
+Primary-only & 18/18 & +17.6 & [-29.3, +60.5] \\
+No-recovery & 18/4 & -514.0 & [-635.8, -394.1] \\
+\midrule
+\multicolumn{4}{@{}l}{Constraint-only configuration: SP versus} \\
+No-recovery & 18/3 & -541.8 & [-660.8, -420.1] \\
+\bottomrule
+\end{tabular*}
+\end{table}

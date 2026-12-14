@@ -1,0 +1,11 @@
+{
+  "arm": "ccmo_2000",
+  "seed": 2033,
+  "protocol": "B_equal_total_distinct",
+  "online_unique": 2000,
+  "online_raw_calls": 2009,
+  "canonical_hv": 0.6326083515808762,
+  "feasible_nd_count": 3,
+  "online_search_seconds": 16.21,
+  "status": "completed"
+}

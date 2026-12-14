@@ -1,0 +1,14 @@
+{
+  "arm": "ws_greedy_50",
+  "seed": 2056,
+  "protocol": "construct_only",
+  "endpoint_hv": 1.1146321547208662,
+  "feasible_nd_count": 1,
+  "feasible": true,
+  "raw_f1_ms": 30.84985080749243,
+  "raw_f2_J": 171443.87252354607,
+  "raw_f3": 0.0,
+  "environment_hash": "6094412cd3ca7c329e3edcdae47296b91411e30b0107467bd77ec0369229fb81",
+  "online_search_seconds": 1.05,
+  "status": "completed"
+}

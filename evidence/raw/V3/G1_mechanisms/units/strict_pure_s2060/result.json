@@ -1,0 +1,20 @@
+{
+  "arm": "strict_pure",
+  "seed": 2060,
+  "protocol": "A_equal_online_distinct",
+  "offline_full_calls": 0,
+  "offline_unique": 0,
+  "online_unique": 1700,
+  "online_raw_calls": 1766,
+  "cache_hits": 66,
+  "canonical_hv": 0.809559537814691,
+  "feasible_nd_count": 26,
+  "repair_exact_evaluations": 29,
+  "online_search_seconds": 167.88,
+  "initial_population_hash": "f712eaa76693057fc38b2786dd927f9d06c88ab2664fe144c2bf27ffa591c80e",
+  "source_note": {
+    "arm": "strict_pure",
+    "inference": "bypass-zeros"
+  },
+  "status": "completed"
+}

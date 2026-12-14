@@ -1,0 +1,13 @@
+{
+  "scenario": "S1",
+  "arm": "ccmo",
+  "seed": 2113,
+  "users": 100,
+  "feasibility_witness_in_init": 1,
+  "offline_full_calls": 0,
+  "online_unique": 1700,
+  "canonical_hv": 0.92194301472151,
+  "feasible_nd_count": 11,
+  "online_search_seconds": 6.03,
+  "status": "completed"
+}

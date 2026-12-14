@@ -1,0 +1,30 @@
+\ifdim\columnwidth<\textwidth
+\begin{table}[H]
+\else
+\begin{table}[!htbp]
+\fi
+\centering
+\caption{Post-hoc SP--baseline paired HV contrasts under Protocol A.}
+\label{tab:sp_external}
+\footnotesize
+\setlength{\tabcolsep}{1pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Baseline & $\Delta$HV & 95\% CI & W/T/L & $p_H$ \\
+\midrule
+\multicolumn{5}{l}{Original: 2031--2040} \\
+CCMO & +0.1836 & [+0.1467, +0.2206] & 10/0/0 & 0.0195 \\
+C-TAEA & +0.2434 & [+0.1941, +0.2933] & 10/0/0 & 0.0195 \\
+MOEA/D-3 & +0.2366 & [+0.2024, +0.2723] & 10/0/0 & 0.0195 \\
+NSGA-II & +0.2282 & [+0.1926, +0.2691] & 10/0/0 & 0.0195 \\
+MOPSO & +0.2539 & [+0.2080, +0.3017] & 10/0/0 & 0.0195 \\
+\midrule
+\multicolumn{5}{l}{Confirmation: 2051--2060} \\
+CCMO & +0.1571 & [+0.1103, +0.2095] & 10/0/0 & 0.0195 \\
+C-TAEA & +0.1685 & [+0.1214, +0.2187] & 10/0/0 & 0.0195 \\
+MOEA/D-3 & +0.1650 & [+0.1210, +0.2097] & 10/0/0 & 0.0195 \\
+NSGA-II & +0.1517 & [+0.1107, +0.1979] & 10/0/0 & 0.0195 \\
+MOPSO & +0.1731 & [+0.1233, +0.2249] & 10/0/0 & 0.0195 \\
+\bottomrule
+\end{tabular*}
+\end{table}

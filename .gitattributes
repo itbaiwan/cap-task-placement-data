@@ -1,0 +1,3 @@
+# Preserve the exact bytes of the release, including original CSV line endings.
+* -text
+*.npz binary

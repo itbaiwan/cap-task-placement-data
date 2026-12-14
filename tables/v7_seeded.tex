@@ -1,0 +1,27 @@
+\begin{table}[!htp]
+\centering
+\caption{Heuristic constructions and +H searches: complete records,
+endpoint HV (mean $\pm$ sample SD), and mean feasible-ND size. All listed
+methods are feasible in all 20 snapshots.}
+\label{tab:heuristics}
+\footnotesize
+\setlength{\tabcolsep}{1pt}
+\renewcommand{\arraystretch}{1.05}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Method & Records & HV: 2031--2040 & HV: 2051--2060 & ND \\
+\midrule
+EDF-Greedy & 1 & $0.6649\pm0.0581$ & $0.6869\pm0.0447$ & 1.0 \\
+WSR & 50--54 & $1.0832\pm0.0238$ & $1.0889\pm0.0459$ & 8.5 \\
+WS+ & 404--1218 & $1.1331\pm0.0101$ & $1.1291\pm0.0204$ & 72.7 \\
+\midrule
+NSGA-II+H & 1700 & $1.1153\pm0.0126$ & $1.1101\pm0.0219$ & 5.4 \\
+RND+H & 1700 & $1.1185\pm0.0124$ & $1.1130\pm0.0219$ & 14.1 \\
+NoRec+H & 1700 & $1.1237\pm0.0100$ & $1.1191\pm0.0208$ & 42.9 \\
+SP+H & 1700 & $1.1237\pm0.0102$ & $1.1194\pm0.0208$ & 45.8 \\
+CCMO+H & 1700 & $1.1263\pm0.0096$ & $1.1244\pm0.0153$ & 80.0 \\
+\midrule
+SP & 1700 & $0.8948\pm0.0741$ & $0.8396\pm0.1056$ & 49.4 \\
+\bottomrule
+\end{tabular*}
+\end{table}

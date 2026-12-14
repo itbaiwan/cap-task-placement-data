@@ -1,0 +1,11 @@
+{
+  "arm": "nsga2_2000",
+  "seed": 2037,
+  "protocol": "B_equal_total_distinct",
+  "online_unique": 2000,
+  "online_raw_calls": "",
+  "canonical_hv": 0.529462056194789,
+  "feasible_nd_count": 1,
+  "online_search_seconds": 35.61,
+  "status": "completed"
+}
